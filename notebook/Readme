@@ -3,7 +3,8 @@ Causal-effect distillation and budget-constrained state-intervention policy lear
 
 ## ACIC 2017 semi-synthetic benchmark (IID setting 110)
 
-Notebook: `notebooks/ACIC2017_iid110_causal_distillation.ipynb`
+Notebook: `notebooks/ACIC2017_iid110_causal_distillation_notebook_analysis.ipynb`
+
 
 The notebook generates ACIC 2017 IID setting 110 (replications 1-10) with the
 official `aciccomp2017` R package, fits the causal-forest and BCF teachers,
@@ -16,8 +17,6 @@ How to run:
 1. Open the notebook in Google Colab (or locally with R installed).
 2. Run the setup cell. It installs the pinned versions listed below. If it
    asks for a restart, restart the runtime and run all cells again.
-3. `SMOKE_TEST = True` (default) runs replication 1 only and compares it
-   with the replication-1 values of the original run.
-4. `SMOKE_TEST = False` runs all ten replications and compares the means and
-   SDs with the manuscript tables.
+3. `SMOKE_TEST = True` (default) runs replication 1 only
+4. `SMOKE_TEST = False` runs all ten replications
 
